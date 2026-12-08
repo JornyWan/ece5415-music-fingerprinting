@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+*.so
+reproduced*/
+*.wav
+*.flac
+*.mp3
+*.m4a
+*.npz
+*.zip
+*.pdf
